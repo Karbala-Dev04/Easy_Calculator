@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    background: linear-gradient(65deg, rgb(255, 98, 0), rgb(255, 255, 255));
+
+}
+
+.container{
+    border: 2px solid;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 65px 30px;
+    border-radius: 10px ;
+    box-shadow: 0px 1px 8px 4px #1a1a1aa1;;
+    background: linear-gradient(55deg, rgb(255, 98, 0), rgb(255, 255, 255));
+}
+
+select,input,button{
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 7px;
+}
+

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculatrice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <h1>Calculatrice simple</h1>
+
+        <!-- le premier nombre  -->
+        <input type="number" name="premier_nbre" id="champ1" placeholder=" Premier nombre">
+
+        <!-- choix de l'operateur  -->
+        <select name="operation" id="operateur">
+            <option value="choix" id="choisir">Choisir un opérateur</option>
+            <option value="+" id="addition">Addition (+)</option>
+            <option value="-" id="soustraction">Soustration (-)</option>
+            <option value="x" id="multiplication">Multiplication (x)</option>
+            <option value="/" id="division">Division(/)</option>
+        </select>
+
+        <!-- le deuxieme nombre  -->
+        <input type="number" name="deuxieme_nbre" id="champ2" placeholder=" Deuxieme nombre">
+
+        <!-- le bouton pour afficher le resultat  -->
+        <button id="btn_result">Calculer</button>
+
+        <!-- espace resultat -->
+        <div id="afficheur"></div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
